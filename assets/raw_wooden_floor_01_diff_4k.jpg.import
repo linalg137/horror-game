@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://fhuttycccbt7"
-path.s3tc="res://.godot/imported/Wood076_2K-JPG_Color.jpg-c52610af448b0ea31990ecd83c859849.s3tc.ctex"
+uid="uid://beibm8yb7wdwl"
+path.s3tc="res://.godot/imported/raw_wooden_floor_01_diff_4k.jpg-cf149e549c3e323511103a25e8c87ebc.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Wood076_2K-JPG_Color.jpg"
-dest_files=["res://.godot/imported/Wood076_2K-JPG_Color.jpg-c52610af448b0ea31990ecd83c859849.s3tc.ctex"]
+source_file="res://assets/raw_wooden_floor_01_diff_4k.jpg"
+dest_files=["res://.godot/imported/raw_wooden_floor_01_diff_4k.jpg-cf149e549c3e323511103a25e8c87ebc.s3tc.ctex"]
 
 [params]
 

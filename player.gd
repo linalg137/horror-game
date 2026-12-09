@@ -1,6 +1,6 @@
 extends CharacterBody3D
 
-const SPEED = 7.0
+const SPEED = 10.0
 const MOUSE_SENS = 0.003
 
 @onready var neck = $Neck
