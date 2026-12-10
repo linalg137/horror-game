@@ -7,6 +7,7 @@ extends Node
 @onready var ending = $"../end"
 @onready var static_sound = $"../AudioStreamPlayer3D"
 @onready var label = $"../CanvasLayer/Label"
+@onready var flash = $"../CanvasLayer/FlashRect"
 
 var stage := 0
 var timer := 0.0
@@ -32,7 +33,7 @@ func change_stage(new_stage):
 	
 	match stage: 
 		1: 
-			label.text = "Before regret, you had so much potential."
+			label.text = "Before you wasted it all, you had so much potential."
 			school.visible = true
 		2: 
 			label.text = "You thought there would be more time."
@@ -43,3 +44,9 @@ func change_stage(new_stage):
 		4: 
 			label.text = "Somethings are easier to ignore than confront, huh?"
 			ending.visible = true
+
+func do_flash():
+	flash.visible = true
+	await get_tree().create_timer(0.15).timeout
+	flash.visible = false
+	

@@ -3,6 +3,7 @@ extends CharacterBody3D
 const SPEED = 15.0
 const MOUSE_SENS = 0.003
 
+var can_move = true 
 @onready var neck = $Neck
 @onready var camera = $Neck/Camera3D
 	
@@ -19,6 +20,8 @@ func _input(event):
 		neck.rotation.x = clamp(neck.rotation.x, deg_to_rad(-80), deg_to_rad(80))
 
 func _physics_process(delta):
+	if !can_move:
+		return
 	var input_dir = Input.get_vector(
 		"move_left",
 		"move_right",
@@ -38,3 +41,7 @@ func _physics_process(delta):
 		velocity.z = move_toward(velocity.z, 0, SPEED)
 	
 	move_and_slide()
+
+
+func _on_area_3d_body_entered(body: Node3D) -> void:
+	pass # Replace with function body.

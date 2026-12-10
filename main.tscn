@@ -21,15 +21,17 @@
 [ext_resource type="PackedScene" uid="uid://sbj1lvxmw6jh" path="res://assets/Desk by Niko Hokkanen - c406LNgto0n.glb" id="18_074og"]
 [ext_resource type="PackedScene" uid="uid://bn5omd6k74xy1" path="res://assets/Window1 white open 1731 by Virna Medina - 3P_Y8kq4Yz0.glb" id="20_82xsv"]
 [ext_resource type="PackedScene" uid="uid://61r1dfcmtjyb" path="res://assets/Bookshelf by Wanja Pflüger - 15B0ihXkg3C.glb" id="21_getpj"]
+[ext_resource type="PackedScene" uid="uid://csut56b0prs01" path="res://Simple bar by Russell Morgan - b4_X-wRqmyP.glb" id="22_a6jrf"]
 [ext_resource type="PackedScene" uid="uid://cpth841xbl64e" path="res://assets/Side table by Darwin Yamamoto - dfL6q_VTWVf.glb" id="22_d13ii"]
-[ext_resource type="PackedScene" uid="uid://brk444lamjvgc" path="res://assets/Crushed Soda Can by Thermo_DynAmics - F9RZE7EnWl.glb" id="23_1u8w0"]
-[ext_resource type="PackedScene" uid="uid://w7lxuphg5ndy" path="res://Envelopes by Jarlan Perez - 78Q1KEu-sSR.glb" id="24_lswn8"]
-[ext_resource type="PackedScene" uid="uid://dges2mgatyak" path="res://trah bag grey by Jens Kull - axTuG36RXnN.glb" id="25_a6jrf"]
-[ext_resource type="PackedScene" uid="uid://dwf3dwrgfehxm" path="res://Cardboard Boxes by Quaternius - V9KbWC8Vd6.glb" id="27_a6jrf"]
-[ext_resource type="PackedScene" uid="uid://yhu6fvalvtdf" path="res://assets/Various Stacks of Paper by Jarlan Perez - 0DL5rjkcbTH.glb" id="27_xuqvo"]
+[ext_resource type="PackedScene" uid="uid://bhnv0n4gxsoqk" path="res://assets/Bottle by Quaternius - FAHsHFXfTf.glb" id="25_jq2sk"]
+[ext_resource type="Script" uid="uid://djpuv8fywlmyl" path="res://arrow_1.gd" id="28_kq58d"]
+[ext_resource type="Texture2D" uid="uid://cj37m48cxrujk" path="res://arrow.png" id="28_qsp4k"]
 [ext_resource type="Script" uid="uid://dhme0kceartfw" path="res://game_manager.gd" id="28_xuqvo"]
 [ext_resource type="AudioStream" uid="uid://bbu7wddqj8x2p" path="res://assets/fnaf-1-sfx-16-18-fnaf-1-static.mp3" id="29_qsp4k"]
 [ext_resource type="FontFile" uid="uid://bg02yxoa1lxbn" path="res://assets/SpecialElite-Regular.ttf" id="30_kq58d"]
+[ext_resource type="Script" uid="uid://58hk3sc5c40x" path="res://arrow_2.gd" id="30_seu75"]
+[ext_resource type="Script" uid="uid://8bdcg5lkavkn" path="res://arrow_3.gd" id="31_seu75"]
+[ext_resource type="Script" uid="uid://di7tiekmke3wv" path="res://arrow_4.gd" id="32_htxhm"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_v4lyh"]
 height = 3.16
@@ -210,6 +212,9 @@ albedo_color = Color(0, 0, 0, 1)
 albedo_texture = SubResource("CompressedTexture2D_efxa6")
 uv1_scale = Vector3(0.725, 0.725, 0.725)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_u853y"]
+size = Vector3(14, 16, 8)
+
 [node name="Main" type="Node3D" unique_id=1868289842]
 
 [node name="Player" type="CharacterBody3D" parent="." unique_id=49671752]
@@ -254,22 +259,26 @@ surface_material_override/0 = SubResource("StandardMaterial3D_5vvyt")
 
 [node name="C" type="MeshInstance3D" parent="House/Floor" unique_id=3965179]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.37, 25, -0.38)
+visible = false
 gi_lightmap_texel_scale = 0.5779
 mesh = SubResource("BoxMesh_3onca")
 surface_material_override/0 = SubResource("StandardMaterial3D_5vvyt")
 
 [node name="C2" type="MeshInstance3D" parent="House/Floor" unique_id=1430527354]
 transform = Transform3D(0.96, 0, 0, 0, 0.96, 0, 0, 0, 0.96, -2.4950001, 25, -69.91247)
+visible = false
 mesh = SubResource("BoxMesh_3prx4")
 surface_material_override/0 = SubResource("StandardMaterial3D_c6i3y")
 
 [node name="C4" type="MeshInstance3D" parent="House/Floor" unique_id=1912634292]
 transform = Transform3D(0.96, 0, 0, 0, 0.96, 0, 0, 0, 0.96, -2.015, -1, -69.91247)
+visible = false
 mesh = SubResource("BoxMesh_3prx4")
 surface_material_override/0 = SubResource("StandardMaterial3D_c6i3y")
 
 [node name="C3" type="MeshInstance3D" parent="House/Floor" unique_id=109835630]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.994907, 50.602398, -91.31838)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.994907, 44.602398, -91.31838)
+visible = false
 mesh = SubResource("BoxMesh_u853y")
 surface_material_override/0 = SubResource("StandardMaterial3D_c2ibq")
 
@@ -422,6 +431,7 @@ transform = Transform3D(-2.0116568e-07, 0, 4.3680005, 0, 4.9152, 0, -4.624, 0, -
 transform = Transform3D(-0.014426374, 0, -1.4988473e-09, 0, 0.014002636, 0, 1.1496013e-09, 0, -0.014890672, -2.000002, 22, -26)
 
 [node name="kiddo" type="Node3D" parent="." unique_id=926428993]
+visible = false
 
 [node name="MeshInstance3D8" type="MeshInstance3D" parent="kiddo" unique_id=1675035847]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.38125, 26.460115, -57.0317)
@@ -549,26 +559,10 @@ transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 70.851105, 20.821428, -
 mesh = SubResource("BoxMesh_rg6rc")
 surface_material_override/0 = SubResource("StandardMaterial3D_03owx")
 
-[node name="Side table by Darwin Yamamoto - dfL6q_VTWVf" parent="living room" unique_id=1065221206 instance=ExtResource("22_d13ii")]
-transform = Transform3D(12.421499, 0, 0, 0, 8.354587, 0, 0, 0, 12.6207905, 45, 5, -94)
-
-[node name="Crushed Soda Can by Thermo_DynAmics - F9RZE7EnWl" parent="living room" unique_id=457622144 instance=ExtResource("23_1u8w0")]
-transform = Transform3D(24.488522, 0, -24.488522, 0, 30.784, 0, 24.488522, 0, 24.488522, 37, 1, -102)
-
-[node name="Envelopes by Jarlan Perez - 78Q1KEu-sSR" parent="living room" unique_id=1713772075 instance=ExtResource("24_lswn8")]
-transform = Transform3D(1.9745381, 0, 1.1400001, 0, 2.2800002, 0, -1.1400001, 0, 1.9745381, 47, 9.4, -97)
-
-[node name="trah bag grey by Jens Kull - axTuG36RXnN" parent="living room" unique_id=1280275070 instance=ExtResource("25_a6jrf")]
-transform = Transform3D(24.4, 0, 9.536743e-07, 0, 34.16, 0, -9.536743e-07, 0, 29.28, 60.999996, 6.000001, -62)
-
-[node name="Root Scene2" parent="living room" unique_id=648444168 instance=ExtResource("27_a6jrf")]
-transform = Transform3D(1.9411429, 0, 7.244443, 0, 7.4999995, 0, -7.244443, 0, 1.9411429, 63, 0, -72)
-
-[node name="Various Stacks of Paper by Jarlan Perez - 0DL5rjkcbTH" parent="living room" unique_id=763670265 instance=ExtResource("27_xuqvo")]
-transform = Transform3D(22.268068, 0, 5.2438383, 0, 6.2369995, 0, -5.966711, 0, 19.570267, 44, 9.5, -93)
+[node name="Simple bar by Russell Morgan - b4_X-wRqmyP" parent="living room" unique_id=385859595 instance=ExtResource("22_a6jrf")]
+transform = Transform3D(-2.2911759e-07, 0, 6.000001, 0, 9.4752, 0, -5.2415996, 0, -2.6226834e-07, 61, 12, -96)
 
 [node name="end" type="Node3D" parent="." unique_id=926704846]
-visible = false
 
 [node name="MeshInstance3D8" type="MeshInstance3D" parent="end" unique_id=1816845420]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.38125, 20.460115, -57.0317)
@@ -594,11 +588,11 @@ transform = Transform3D(9.0585, 0, 0, 0, 8.723, 0, 0, 0, 8.235, 47, 3, -112)
 [node name="Desk by Niko Hokkanen - c406LNgto0n" parent="end" unique_id=116037743 instance=ExtResource("18_074og")]
 transform = Transform3D(-4.9201543e-07, 0, 10.130401, 0, 9.11736, 0, -11.256001, 0, -4.4281387e-07, 54, 9, -90)
 
-[node name="Various Stacks of Paper by Jarlan Perez - 0DL5rjkcbTH" parent="end" unique_id=827895261 instance=ExtResource("27_xuqvo")]
-transform = Transform3D(22.268068, 0, 5.2438383, 0, 6.2369995, 0, -5.966711, 0, 19.570267, 44, 9.5, -72)
-
 [node name="Side table by Darwin Yamamoto - dfL6q_VTWVf" parent="end" unique_id=598537339 instance=ExtResource("22_d13ii")]
 transform = Transform3D(12.421499, 0, 0, 0, 8.354587, 0, 0, 0, 12.6207905, 42, 5, -72)
+
+[node name="wine bottle" parent="end" unique_id=26319572 instance=ExtResource("25_jq2sk")]
+transform = Transform3D(2.64, 0, 0, 0, 2.86, 0, 0, 0, 2.86, 42, 9, -72)
 
 [node name="GameManager" type="Node" parent="." unique_id=812610139]
 script = ExtResource("28_xuqvo")
@@ -616,11 +610,80 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -135.0
-offset_top = -77.0
-offset_right = 110.0
+offset_left = -360.0
+offset_top = -97.0
+offset_right = 393.0
 offset_bottom = 3.0
 grow_horizontal = 2
 grow_vertical = 0
 theme_override_fonts/font = ExtResource("30_kq58d")
-theme_override_font_sizes/font_size = 40
+theme_override_font_sizes/font_size = 25
+
+[node name="FlashRect" type="ColorRect" parent="CanvasLayer" unique_id=1141508883]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Arrow1" type="Node3D" parent="." unique_id=283870479]
+script = ExtResource("28_kq58d")
+
+[node name="Sprite3D" type="Sprite3D" parent="Arrow1" unique_id=1586757482]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 9, 1, -19)
+texture = ExtResource("28_qsp4k")
+
+[node name="Area3D" type="Area3D" parent="Arrow1" unique_id=923320910]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Arrow1/Area3D" unique_id=590672041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 10.5, -18.5)
+shape = SubResource("BoxShape3D_u853y")
+
+[node name="Arrow2" type="Node3D" parent="." unique_id=1497629116]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -19)
+script = ExtResource("30_seu75")
+
+[node name="Sprite3D" type="Sprite3D" parent="Arrow2" unique_id=1382097305]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 9, 1, -19)
+texture = ExtResource("28_qsp4k")
+
+[node name="Area3D" type="Area3D" parent="Arrow2" unique_id=2024578187]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Arrow2/Area3D" unique_id=902357359]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 10.5, -18.5)
+shape = SubResource("BoxShape3D_u853y")
+
+[node name="Arrow3" type="Node3D" parent="." unique_id=2023162405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -42)
+script = ExtResource("31_seu75")
+
+[node name="Sprite3D" type="Sprite3D" parent="Arrow3" unique_id=2128271551]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 9, 1, -19)
+texture = ExtResource("28_qsp4k")
+
+[node name="Area3D" type="Area3D" parent="Arrow3" unique_id=907578415]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Arrow3/Area3D" unique_id=1337913722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 10.5, -18.5)
+shape = SubResource("BoxShape3D_u853y")
+
+[node name="Arrow4" type="Node3D" parent="." unique_id=526550020]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -65)
+script = ExtResource("32_htxhm")
+
+[node name="Sprite3D" type="Sprite3D" parent="Arrow4" unique_id=541077926]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 9, 1, -19)
+texture = ExtResource("28_qsp4k")
+
+[node name="Area3D" type="Area3D" parent="Arrow4" unique_id=1784530373]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Arrow4/Area3D" unique_id=58701016]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 10.5, -18.5)
+shape = SubResource("BoxShape3D_u853y")
+
+[connection signal="body_entered" from="Arrow1/Area3D" to="Arrow1" method="_on_area_3d_body_entered"]
+[connection signal="child_entered_tree" from="Arrow2" to="Arrow2" method="_on_child_entered_tree"]
+[connection signal="body_entered" from="Arrow2/Area3D" to="Arrow2" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="Arrow3/Area3D" to="Arrow3" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="Arrow4/Area3D" to="Arrow4" method="_on_area_3d_body_entered"]
