@@ -21,6 +21,15 @@
 [ext_resource type="PackedScene" uid="uid://sbj1lvxmw6jh" path="res://assets/Desk by Niko Hokkanen - c406LNgto0n.glb" id="18_074og"]
 [ext_resource type="PackedScene" uid="uid://bn5omd6k74xy1" path="res://assets/Window1 white open 1731 by Virna Medina - 3P_Y8kq4Yz0.glb" id="20_82xsv"]
 [ext_resource type="PackedScene" uid="uid://61r1dfcmtjyb" path="res://assets/Bookshelf by Wanja Pflüger - 15B0ihXkg3C.glb" id="21_getpj"]
+[ext_resource type="PackedScene" uid="uid://cpth841xbl64e" path="res://assets/Side table by Darwin Yamamoto - dfL6q_VTWVf.glb" id="22_d13ii"]
+[ext_resource type="PackedScene" uid="uid://brk444lamjvgc" path="res://assets/Crushed Soda Can by Thermo_DynAmics - F9RZE7EnWl.glb" id="23_1u8w0"]
+[ext_resource type="PackedScene" uid="uid://w7lxuphg5ndy" path="res://Envelopes by Jarlan Perez - 78Q1KEu-sSR.glb" id="24_lswn8"]
+[ext_resource type="PackedScene" uid="uid://dges2mgatyak" path="res://trah bag grey by Jens Kull - axTuG36RXnN.glb" id="25_a6jrf"]
+[ext_resource type="PackedScene" uid="uid://dwf3dwrgfehxm" path="res://Cardboard Boxes by Quaternius - V9KbWC8Vd6.glb" id="27_a6jrf"]
+[ext_resource type="PackedScene" uid="uid://yhu6fvalvtdf" path="res://assets/Various Stacks of Paper by Jarlan Perez - 0DL5rjkcbTH.glb" id="27_xuqvo"]
+[ext_resource type="Script" uid="uid://dhme0kceartfw" path="res://game_manager.gd" id="28_xuqvo"]
+[ext_resource type="AudioStream" uid="uid://bbu7wddqj8x2p" path="res://assets/fnaf-1-sfx-16-18-fnaf-1-static.mp3" id="29_qsp4k"]
+[ext_resource type="FontFile" uid="uid://bg02yxoa1lxbn" path="res://assets/SpecialElite-Regular.ttf" id="30_kq58d"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_v4lyh"]
 height = 3.16
@@ -35,7 +44,7 @@ albedo_texture = ExtResource("3_272bh")
 uv1_scale = Vector3(6, 6, 2)
 
 [sub_resource type="BoxMesh" id="BoxMesh_3prx4"]
-size = Vector3(41, 1, 107)
+size = Vector3(40, 1, 107)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c6i3y"]
 albedo_texture = ExtResource("3_272bh")
@@ -49,7 +58,7 @@ albedo_texture = ExtResource("3_272bh")
 uv1_scale = Vector3(4, 4, 1.5)
 
 [sub_resource type="BoxMesh" id="BoxMesh_gb261"]
-size = Vector3(2, 25.949028, 25.4738)
+size = Vector3(2, 25.949028, 49)
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fos0i"]
 load_path = "res://.godot/imported/PaintedPlaster017_2K-JPG_Color.jpg-c1984cfca06e3eb6cb2b8bf04da57a5a.s3tc.ctex"
@@ -114,7 +123,7 @@ albedo_texture = SubResource("CompressedTexture2D_fos0i")
 uv1_scale = Vector3(3, 2, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_0204w"]
-size = Vector3(3, 11, 32.681885)
+size = Vector3(2, 43, 69)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sc1dx"]
 albedo_color = Color(0.90588236, 0.88235295, 0.7882353, 1)
@@ -143,16 +152,16 @@ size = Vector3(48.323853, 41.11914, 65.40799)
 size = Vector3(1.7215004, 19.675598, 121.515236)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_qaxhe"]
-size = Vector3(42.96216, 22.149292, 8.627533)
+size = Vector3(59, 22.149292, 8.627533)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_0rsf6"]
 size = Vector3(4.677109, 20.561646, 83.73779)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_w53d7"]
-size = Vector3(64.09076, 55.873547, 27.896805)
+size = Vector3(33, 55.873547, 27.896805)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_b7s7d"]
-size = Vector3(33.839478, 68.341675, 83)
+size = Vector3(57, 72, 75)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_v4lyh"]
 size = Vector3(1.4925617, 19.789124, 26.716248)
@@ -175,29 +184,29 @@ metallic = 1.0
 metallic_specular = 0.82
 
 [sub_resource type="BoxMesh" id="BoxMesh_dcl6b"]
-size = Vector3(62, 42, 0.6407318)
+size = Vector3(62, 73, 0.6407318)
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_efxa6"]
 load_path = "res://.godot/imported/PaintedPlaster017_2K-JPG_Color.jpg-c1984cfca06e3eb6cb2b8bf04da57a5a.s3tc.ctex"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_20pc6"]
-albedo_color = Color(0.13333334, 0.52156866, 0.8235294, 1)
+albedo_color = Color(0, 0, 0, 1)
 albedo_texture = SubResource("CompressedTexture2D_efxa6")
 uv1_scale = Vector3(0.725, 0.725, 0.725)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wkp8b"]
-albedo_color = Color(0.9254902, 0.9411765, 0.9490196, 1)
+albedo_color = Color(0, 0, 0, 1)
 albedo_texture = SubResource("CompressedTexture2D_fos0i")
 
 [sub_resource type="BoxMesh" id="BoxMesh_rg6rc"]
-size = Vector3(0.8198242, 32.699303, 85)
+size = Vector3(0.8198242, 72, 85)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_03owx"]
-albedo_color = Color(0.9261106, 0.9418709, 0.94779557, 1)
+albedo_color = Color(0, 0, 0, 1)
 albedo_texture = SubResource("CompressedTexture2D_fos0i")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yaehf"]
-albedo_color = Color(0.9254902, 0.9411765, 0.9490196, 1)
+albedo_color = Color(0, 0, 0, 1)
 albedo_texture = SubResource("CompressedTexture2D_efxa6")
 uv1_scale = Vector3(0.725, 0.725, 0.725)
 
@@ -245,26 +254,22 @@ surface_material_override/0 = SubResource("StandardMaterial3D_5vvyt")
 
 [node name="C" type="MeshInstance3D" parent="House/Floor" unique_id=3965179]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.37, 25, -0.38)
-visible = false
 gi_lightmap_texel_scale = 0.5779
 mesh = SubResource("BoxMesh_3onca")
 surface_material_override/0 = SubResource("StandardMaterial3D_5vvyt")
 
 [node name="C2" type="MeshInstance3D" parent="House/Floor" unique_id=1430527354]
-transform = Transform3D(0.96, 0, 0, 0, 0.96, 0, 0, 0, 0.96, -2.015, 25, -69.91247)
-visible = false
+transform = Transform3D(0.96, 0, 0, 0, 0.96, 0, 0, 0, 0.96, -2.4950001, 25, -69.91247)
 mesh = SubResource("BoxMesh_3prx4")
 surface_material_override/0 = SubResource("StandardMaterial3D_c6i3y")
 
 [node name="C4" type="MeshInstance3D" parent="House/Floor" unique_id=1912634292]
 transform = Transform3D(0.96, 0, 0, 0, 0.96, 0, 0, 0, 0.96, -2.015, -1, -69.91247)
-visible = false
 mesh = SubResource("BoxMesh_3prx4")
 surface_material_override/0 = SubResource("StandardMaterial3D_c6i3y")
 
 [node name="C3" type="MeshInstance3D" parent="House/Floor" unique_id=109835630]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.994907, 26.602398, -91.31838)
-visible = false
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.994907, 50.602398, -91.31838)
 mesh = SubResource("BoxMesh_u853y")
 surface_material_override/0 = SubResource("StandardMaterial3D_c2ibq")
 
@@ -285,7 +290,7 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -9, 
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.55262375, -67.40277)
 
 [node name="MeshInstance3D7" type="MeshInstance3D" parent="House/Walls3" unique_id=1634529201]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.473284, 13.365389, -38.58127)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.473284, 13.365389, -50.81817)
 mesh = SubResource("BoxMesh_gb261")
 surface_material_override/0 = SubResource("StandardMaterial3D_trn2v")
 
@@ -330,12 +335,9 @@ mesh = SubResource("BoxMesh_w53d7")
 surface_material_override/0 = SubResource("StandardMaterial3D_uu6xs")
 
 [node name="MeshInstance3D11" type="MeshInstance3D" parent="House/Walls3" unique_id=770206695]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.980583, 21.842, -24.99427)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.480583, 37.842, -23.153328)
 mesh = SubResource("BoxMesh_0204w")
 surface_material_override/0 = SubResource("StandardMaterial3D_sc1dx")
-
-[node name="Message board by Poly by Google - fDpegPgEB0j (1)" parent="House/Walls3" unique_id=1452945669 instance=ExtResource("6_cegan")]
-transform = Transform3D(2.489179e-08, 3.0868276e-23, 0.19199997, -2.1721616e-09, 0.19199997, 0, -0.19199999, -2.1721616e-09, 2.4891788e-08, 44, 12.552624, 8.402771)
 
 [node name="RoomDoor" type="StaticBody3D" parent="House" unique_id=352078224]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.55262375, -67.40277)
@@ -366,7 +368,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.11968, 9.337799, -25.71828
 shape = SubResource("BoxShape3D_wn8gf")
 
 [node name="CollisionShape3D5" type="CollisionShape3D" parent="Walls2" unique_id=168780777]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 38.157593, 10.574646, -53.041885)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.176514, 10.574646, -53.041885)
 shape = SubResource("BoxShape3D_qaxhe")
 
 [node name="CollisionShape3D6" type="CollisionShape3D" parent="Walls2" unique_id=945401646]
@@ -374,11 +376,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 69.8995, 9.780823, -88.20239)
 shape = SubResource("BoxShape3D_0rsf6")
 
 [node name="CollisionShape3D7" type="CollisionShape3D" parent="Walls2" unique_id=105712332]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.308502, 27.436773, -131.63193)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.1, 0.76312256, 27.436773, -132.63193)
 shape = SubResource("BoxShape3D_w53d7")
 
 [node name="CollisionShape3D8" type="CollisionShape3D" parent="Walls2" unique_id=1921738430]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.814148, 33.670837, -157.79028)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44.39441, 31.841675, -161.79028)
 shape = SubResource("BoxShape3D_b7s7d")
 
 [node name="CollisionShape3D9" type="CollisionShape3D" parent="Walls2" unique_id=1161121837]
@@ -419,111 +421,206 @@ transform = Transform3D(-2.0116568e-07, 0, 4.3680005, 0, 4.9152, 0, -4.624, 0, -
 [node name="Shower head by Poly by Google - 3o_PUcqYjaF" parent="Main room" unique_id=794129087 instance=ExtResource("9_kek77")]
 transform = Transform3D(-0.014426374, 0, -1.4988473e-09, 0, 0.014002636, 0, 1.1496013e-09, 0, -0.014890672, -2.000002, 22, -26)
 
-[node name="Changing Room" type="Node3D" parent="." unique_id=1488845231]
+[node name="kiddo" type="Node3D" parent="." unique_id=926428993]
 
-[node name="kiddo" type="Node3D" parent="Changing Room" unique_id=926428993]
-visible = false
-
-[node name="MeshInstance3D8" type="MeshInstance3D" parent="Changing Room/kiddo" unique_id=1675035847]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.38125, 20.460115, -57.0317)
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="kiddo" unique_id=1675035847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.38125, 26.460115, -57.0317)
 mesh = SubResource("BoxMesh_dcl6b")
 surface_material_override/0 = SubResource("StandardMaterial3D_20pc6")
 
-[node name="MeshInstance3D10" type="MeshInstance3D" parent="Changing Room/kiddo" unique_id=1980473249]
-transform = Transform3D(0.9910751, 0, 0, 0, 1.2077882, 0, 0, 0, 0.9910751, 46.960487, 6.8439837, -124.88977)
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="kiddo" unique_id=1980473249]
+transform = Transform3D(0.9910751, 0, 0, 0, 1.2077882, 0, 0, 0, 0.9910751, 46.960487, 18.317972, -124.88977)
 mesh = SubResource("BoxMesh_dcl6b")
 surface_material_override/0 = SubResource("StandardMaterial3D_wkp8b")
 
-[node name="MeshInstance3D14" type="MeshInstance3D" parent="Changing Room/kiddo" unique_id=1462027096]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.851105, 18.421429, -88.31972)
+[node name="MeshInstance3D14" type="MeshInstance3D" parent="kiddo" unique_id=1462027096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65.851105, 25.571777, -88.31972)
 mesh = SubResource("BoxMesh_rg6rc")
 surface_material_override/0 = SubResource("StandardMaterial3D_03owx")
 
-[node name="Toy train by Jair Trejo - 2jFwyCzAAaP" parent="Changing Room/kiddo" unique_id=980085675 instance=ExtResource("12_ycdy4")]
+[node name="Toy train by Jair Trejo - 2jFwyCzAAaP" parent="kiddo" unique_id=980085675 instance=ExtResource("12_ycdy4")]
 transform = Transform3D(-5.1549006, 0, 13.522349, 0, 16.394402, 0, -8.92855, 0, -7.807133, 29, 2, -105)
 
-[node name="Rug Square by Kenney - FiyXx0J6VB" parent="Changing Room/kiddo" unique_id=888455196 instance=ExtResource("13_w48qg")]
+[node name="Rug Square by Kenney - FiyXx0J6VB" parent="kiddo" unique_id=888455196 instance=ExtResource("13_w48qg")]
 transform = Transform3D(26.426403, 0, 0, 0, 26.426403, 0, 0, 0, 26.426403, 43, 1, -118)
 
-[node name="Bed Single by Kenney - sn8az3odMR" parent="Changing Room/kiddo" unique_id=939422528 instance=ExtResource("13_vivmo")]
+[node name="Bed Single by Kenney - sn8az3odMR" parent="kiddo" unique_id=939422528 instance=ExtResource("13_vivmo")]
 transform = Transform3D(27.62813, 0, 0, 0, 28.139763, 0, 0, 0, 19.186201, 74, 0, -81)
 
-[node name="Nightstand _ Bedside Table by Alex Safayan - dO469Hvi0oY" parent="Changing Room/kiddo" unique_id=905154452 instance=ExtResource("14_2cqfq")]
+[node name="Nightstand _ Bedside Table by Alex Safayan - dO469Hvi0oY" parent="kiddo" unique_id=905154452 instance=ExtResource("14_2cqfq")]
 transform = Transform3D(2.1197274, 0, 10.142221, 0, 9.318399, 0, -7.910931, 0, 2.7175994, 39, 5, -65)
 
-[node name="Sprite3D" type="Sprite3D" parent="Changing Room/kiddo" unique_id=970160507]
+[node name="Sprite3D" type="Sprite3D" parent="kiddo" unique_id=970160507]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33, 10, -124)
 texture = ExtResource("15_vivmo")
 
-[node name="MeshInstance3D9" type="MeshInstance3D" parent="Changing Room/kiddo" unique_id=1656136522]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66.851105, 15.974052, -95.91693)
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="kiddo" unique_id=1656136522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66.851105, 22.474052, -95.91693)
 mesh = SubResource("BoxMesh_rg6rc")
 surface_material_override/0 = SubResource("StandardMaterial3D_03owx")
 
-[node name="school" type="Node3D" parent="Changing Room" unique_id=1951824892]
+[node name="school" type="Node3D" parent="." unique_id=1951824892]
 visible = false
 
-[node name="school desk by Jonathan Granskog - eP6XIy9ox83" parent="Changing Room/school" unique_id=847218188 instance=ExtResource("16_yaehf")]
+[node name="school desk by Jonathan Granskog - eP6XIy9ox83" parent="school" unique_id=847218188 instance=ExtResource("16_yaehf")]
 transform = Transform3D(9.0585, 0, 0, 0, 8.723, 0, 0, 0, 8.235, 58, 3, -109)
 
-[node name="school desk by Jonathan Granskog - eP6XIy9ox84" parent="Changing Room/school" unique_id=748077664 instance=ExtResource("16_yaehf")]
+[node name="school desk by Jonathan Granskog - eP6XIy9ox84" parent="school" unique_id=748077664 instance=ExtResource("16_yaehf")]
 transform = Transform3D(9.0585, 0, 0, 0, 8.723, 0, 0, 0, 8.235, 43, 3, -109)
 
-[node name="school desk by Jonathan Granskog - eP6XIy9ox85" parent="Changing Room/school" unique_id=1328933975 instance=ExtResource("16_yaehf")]
+[node name="school desk by Jonathan Granskog - eP6XIy9ox85" parent="school" unique_id=1328933975 instance=ExtResource("16_yaehf")]
 transform = Transform3D(9.0585, 0, 0, 0, 8.723, 0, 0, 0, 8.235, 30, 3, -109)
 
-[node name="school desk by Jonathan Granskog - eP6XIy9ox86" parent="Changing Room/school" unique_id=1660168079 instance=ExtResource("16_yaehf")]
+[node name="school desk by Jonathan Granskog - eP6XIy9ox86" parent="school" unique_id=1660168079 instance=ExtResource("16_yaehf")]
 transform = Transform3D(9.0585, 0, 0, 0, 8.723, 0, 0, 0, 8.235, 30, 3, -92)
 
-[node name="school desk by Jonathan Granskog - eP6XIy9ox87" parent="Changing Room/school" unique_id=1330232221 instance=ExtResource("16_yaehf")]
+[node name="school desk by Jonathan Granskog - eP6XIy9ox87" parent="school" unique_id=1330232221 instance=ExtResource("16_yaehf")]
 transform = Transform3D(9.0585, 0, 0, 0, 8.723, 0, 0, 0, 8.235, 43, 3, -92)
 
-[node name="school desk by Jonathan Granskog - eP6XIy9ox88" parent="Changing Room/school" unique_id=1899623144 instance=ExtResource("16_yaehf")]
+[node name="school desk by Jonathan Granskog - eP6XIy9ox88" parent="school" unique_id=1899623144 instance=ExtResource("16_yaehf")]
 transform = Transform3D(9.0585, 0, 0, 0, 8.723, 0, 0, 0, 8.235, 59, 3, -92)
 
-[node name="Blackboard by jeremy - duhtFXbJCfc" parent="Changing Room/school" unique_id=1399546678 instance=ExtResource("17_074og")]
+[node name="Blackboard by jeremy - duhtFXbJCfc" parent="school" unique_id=1399546678 instance=ExtResource("17_074og")]
 transform = Transform3D(-2.1999998, 0, -1.923301e-07, 0, 2.2, 0, 1.9233009e-07, 0, -2.1999998, 41, 11, -59.000004)
 
-[node name="MeshInstance3D8" type="MeshInstance3D" parent="Changing Room/school" unique_id=721603430]
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="school" unique_id=721603430]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.38125, 20.460115, -57.0317)
 mesh = SubResource("BoxMesh_dcl6b")
 surface_material_override/0 = SubResource("StandardMaterial3D_yaehf")
 
-[node name="MeshInstance3D10" type="MeshInstance3D" parent="Changing Room/school" unique_id=1131020885]
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="school" unique_id=1131020885]
 transform = Transform3D(0.9910751, 0, 0, 0, 1.2077882, 0, 0, 0, 0.9910751, 46.960487, 6.8439837, -124.88977)
 mesh = SubResource("BoxMesh_dcl6b")
 surface_material_override/0 = SubResource("StandardMaterial3D_wkp8b")
 
-[node name="MeshInstance3D14" type="MeshInstance3D" parent="Changing Room/school" unique_id=1210384386]
+[node name="MeshInstance3D14" type="MeshInstance3D" parent="school" unique_id=1210384386]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.851105, 16.421429, -88.31972)
 mesh = SubResource("BoxMesh_rg6rc")
 surface_material_override/0 = SubResource("StandardMaterial3D_03owx")
 
-[node name="office" type="Node3D" parent="Changing Room" unique_id=1327731240]
+[node name="office" type="Node3D" parent="." unique_id=1327731240]
+visible = false
 
-[node name="MeshInstance3D8" type="MeshInstance3D" parent="Changing Room/office" unique_id=985171316]
+[node name="Message board by Poly by Google - fDpegPgEB0j (1)" parent="office" unique_id=1452945669 instance=ExtResource("6_cegan")]
+transform = Transform3D(2.489179e-08, 3.0868276e-23, 0.19199997, -2.1721616e-09, 0.19199997, 0, -0.19199999, -2.1721616e-09, 2.4891788e-08, 44, 12, -59)
+
+[node name="Bookshelf by Wanja Pflüger - 15B0ihXkg3C2" parent="office" unique_id=195332660 instance=ExtResource("21_getpj")]
+transform = Transform3D(-5.299998, 0, -5.420212e-07, 0, 5.2, 0, 4.633405e-07, 0, -6.2000003, 51, 13, -120)
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="office" unique_id=985171316]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.38125, 20.460115, -57.0317)
 mesh = SubResource("BoxMesh_dcl6b")
 surface_material_override/0 = SubResource("StandardMaterial3D_yaehf")
 
-[node name="MeshInstance3D10" type="MeshInstance3D" parent="Changing Room/office" unique_id=948351385]
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="office" unique_id=948351385]
 transform = Transform3D(0.9910751, 0, 0, 0, 1.2077882, 0, 0, 0, 0.9910751, 46.960487, 6.8439837, -124.88977)
 mesh = SubResource("BoxMesh_dcl6b")
 surface_material_override/0 = SubResource("StandardMaterial3D_wkp8b")
 
-[node name="MeshInstance3D14" type="MeshInstance3D" parent="Changing Room/office" unique_id=1871840180]
+[node name="MeshInstance3D14" type="MeshInstance3D" parent="office" unique_id=1871840180]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.851105, 16.421429, -88.31972)
 mesh = SubResource("BoxMesh_rg6rc")
 surface_material_override/0 = SubResource("StandardMaterial3D_03owx")
 
-[node name="Desk by Niko Hokkanen - c406LNgto0n" parent="Changing Room/office" unique_id=684612131 instance=ExtResource("18_074og")]
+[node name="Desk by Niko Hokkanen - c406LNgto0n" parent="office" unique_id=684612131 instance=ExtResource("18_074og")]
 transform = Transform3D(-4.9201543e-07, 0, 10.130401, 0, 9.11736, 0, -11.256001, 0, -4.4281387e-07, 54, 9, -93)
 
-[node name="Window1 white open 1731 by Virna Medina - 3P_Y8kq4Yz0" parent="Changing Room/office" unique_id=827965455 instance=ExtResource("20_82xsv")]
-transform = Transform3D(0, 0, 3.6000006, 0, 3.6000001, 0, -3.6000006, 0, 0, 62, 18, -72)
+[node name="Window1 white open 1731 by Virna Medina - 3P_Y8kq4Yz0" parent="office" unique_id=827965455 instance=ExtResource("20_82xsv")]
+transform = Transform3D(0, 0, 3.6000006, 0, 3.6000001, 0, -3.6000006, 0, 0, 62, 15, -72)
 
-[node name="Bookshelf by Wanja Pflüger - 15B0ihXkg3C" parent="Changing Room/office" unique_id=1393060629 instance=ExtResource("21_getpj")]
+[node name="Bookshelf by Wanja Pflüger - 15B0ihXkg3C" parent="office" unique_id=1393060629 instance=ExtResource("21_getpj")]
 transform = Transform3D(-3.9378028, -1.967626e-08, -1.7716814, 5.0623147e-08, 5.1018314, -1.7000373e-07, 1.0551308, 3.8011618e-07, -6.612007, 28, 12, -121)
 
-[node name="Bookshelf by Wanja Pflüger - 15B0ihXkg3C" parent="." unique_id=195332660 instance=ExtResource("21_getpj")]
-transform = Transform3D(-5.299998, 0, -5.420212e-07, 0, 5.2, 0, 4.633405e-07, 0, -6.2000003, 51, 13, -120)
+[node name="living room" type="Node3D" parent="." unique_id=1828512859]
+visible = false
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="living room" unique_id=1524070722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.38125, 20.460115, -57.0317)
+mesh = SubResource("BoxMesh_dcl6b")
+surface_material_override/0 = SubResource("StandardMaterial3D_yaehf")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="living room" unique_id=1063665448]
+transform = Transform3D(0.9910751, 0, 0, 0, 1.2077882, 0, 0, 0, 0.9910751, 46.960487, 6.8439837, -124.88977)
+mesh = SubResource("BoxMesh_dcl6b")
+surface_material_override/0 = SubResource("StandardMaterial3D_wkp8b")
+
+[node name="MeshInstance3D14" type="MeshInstance3D" parent="living room" unique_id=718076130]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 70.851105, 20.821428, -89.31972)
+mesh = SubResource("BoxMesh_rg6rc")
+surface_material_override/0 = SubResource("StandardMaterial3D_03owx")
+
+[node name="Side table by Darwin Yamamoto - dfL6q_VTWVf" parent="living room" unique_id=1065221206 instance=ExtResource("22_d13ii")]
+transform = Transform3D(12.421499, 0, 0, 0, 8.354587, 0, 0, 0, 12.6207905, 45, 5, -94)
+
+[node name="Crushed Soda Can by Thermo_DynAmics - F9RZE7EnWl" parent="living room" unique_id=457622144 instance=ExtResource("23_1u8w0")]
+transform = Transform3D(24.488522, 0, -24.488522, 0, 30.784, 0, 24.488522, 0, 24.488522, 37, 1, -102)
+
+[node name="Envelopes by Jarlan Perez - 78Q1KEu-sSR" parent="living room" unique_id=1713772075 instance=ExtResource("24_lswn8")]
+transform = Transform3D(1.9745381, 0, 1.1400001, 0, 2.2800002, 0, -1.1400001, 0, 1.9745381, 47, 9.4, -97)
+
+[node name="trah bag grey by Jens Kull - axTuG36RXnN" parent="living room" unique_id=1280275070 instance=ExtResource("25_a6jrf")]
+transform = Transform3D(24.4, 0, 9.536743e-07, 0, 34.16, 0, -9.536743e-07, 0, 29.28, 60.999996, 6.000001, -62)
+
+[node name="Root Scene2" parent="living room" unique_id=648444168 instance=ExtResource("27_a6jrf")]
+transform = Transform3D(1.9411429, 0, 7.244443, 0, 7.4999995, 0, -7.244443, 0, 1.9411429, 63, 0, -72)
+
+[node name="Various Stacks of Paper by Jarlan Perez - 0DL5rjkcbTH" parent="living room" unique_id=763670265 instance=ExtResource("27_xuqvo")]
+transform = Transform3D(22.268068, 0, 5.2438383, 0, 6.2369995, 0, -5.966711, 0, 19.570267, 44, 9.5, -93)
+
+[node name="end" type="Node3D" parent="." unique_id=926704846]
+visible = false
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="end" unique_id=1816845420]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.38125, 20.460115, -57.0317)
+mesh = SubResource("BoxMesh_dcl6b")
+surface_material_override/0 = SubResource("StandardMaterial3D_yaehf")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="end" unique_id=826866616]
+transform = Transform3D(0.9910751, 0, 0, 0, 1.2077882, 0, 0, 0, 0.9910751, 46.960487, 6.8439837, -124.88977)
+mesh = SubResource("BoxMesh_dcl6b")
+surface_material_override/0 = SubResource("StandardMaterial3D_wkp8b")
+
+[node name="MeshInstance3D14" type="MeshInstance3D" parent="end" unique_id=1230301486]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 70.851105, 15.421429, -89.31972)
+mesh = SubResource("BoxMesh_rg6rc")
+surface_material_override/0 = SubResource("StandardMaterial3D_03owx")
+
+[node name="Toy train by Jair Trejo - 2jFwyCzAAaP" parent="end" unique_id=501246148 instance=ExtResource("12_ycdy4")]
+transform = Transform3D(-5.1549006, 0, 13.522349, 0, 16.394402, 0, -8.92855, 0, -7.807133, 29, 2, -105)
+
+[node name="school desk by Jonathan Granskog - eP6XIy9ox83" parent="end" unique_id=1591691043 instance=ExtResource("16_yaehf")]
+transform = Transform3D(9.0585, 0, 0, 0, 8.723, 0, 0, 0, 8.235, 47, 3, -112)
+
+[node name="Desk by Niko Hokkanen - c406LNgto0n" parent="end" unique_id=116037743 instance=ExtResource("18_074og")]
+transform = Transform3D(-4.9201543e-07, 0, 10.130401, 0, 9.11736, 0, -11.256001, 0, -4.4281387e-07, 54, 9, -90)
+
+[node name="Various Stacks of Paper by Jarlan Perez - 0DL5rjkcbTH" parent="end" unique_id=827895261 instance=ExtResource("27_xuqvo")]
+transform = Transform3D(22.268068, 0, 5.2438383, 0, 6.2369995, 0, -5.966711, 0, 19.570267, 44, 9.5, -72)
+
+[node name="Side table by Darwin Yamamoto - dfL6q_VTWVf" parent="end" unique_id=598537339 instance=ExtResource("22_d13ii")]
+transform = Transform3D(12.421499, 0, 0, 0, 8.354587, 0, 0, 0, 12.6207905, 42, 5, -72)
+
+[node name="GameManager" type="Node" parent="." unique_id=812610139]
+script = ExtResource("28_xuqvo")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=423850016]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 2, -122)
+stream = ExtResource("29_qsp4k")
+unit_size = 15.87
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1178059656]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1806158938]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -135.0
+offset_top = -77.0
+offset_right = 110.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("30_kq58d")
+theme_override_font_sizes/font_size = 40

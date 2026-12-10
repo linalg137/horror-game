@@ -1,16 +1,17 @@
 extends CharacterBody3D
 
-const SPEED = 10.0
+const SPEED = 15.0
 const MOUSE_SENS = 0.003
 
 @onready var neck = $Neck
 @onready var camera = $Neck/Camera3D
-
+	
 func _ready():
 	print("PLAYER LOADED")
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
 func _input(event):
+		
 	if event is InputEventMouseMotion:
 		rotate_y(-event.relative.x * MOUSE_SENS)
 		neck.rotate_x(-event.relative.y * MOUSE_SENS)
