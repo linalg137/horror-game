@@ -12,7 +12,7 @@ func _on_area_3d_body_entered(body: Node3D) -> void:
 	if body.name == "Player":
 		player.can_move = false
 		triggered = true
-		label.text = "During this time, it is hypothesized that your brain \n shows you 'flashbacks' from your life."
+		label.text = "During this time, your brain shows you 'flashbacks' \n from your life."
 		label.visible = true
 
 func _process(delta):

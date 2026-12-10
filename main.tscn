@@ -19,8 +19,8 @@
 [ext_resource type="PackedScene" uid="uid://dfgc820h1j5jq" path="res://assets/school desk by Jonathan Granskog - eP6XIy9ox83.glb" id="16_yaehf"]
 [ext_resource type="PackedScene" uid="uid://jrir466hw6en" path="res://assets/Blackboard by jeremy - duhtFXbJCfc.glb" id="17_074og"]
 [ext_resource type="PackedScene" uid="uid://sbj1lvxmw6jh" path="res://assets/Desk by Niko Hokkanen - c406LNgto0n.glb" id="18_074og"]
-[ext_resource type="PackedScene" uid="uid://bn5omd6k74xy1" path="res://assets/Window1 white open 1731 by Virna Medina - 3P_Y8kq4Yz0.glb" id="20_82xsv"]
 [ext_resource type="PackedScene" uid="uid://61r1dfcmtjyb" path="res://assets/Bookshelf by Wanja Pflüger - 15B0ihXkg3C.glb" id="21_getpj"]
+[ext_resource type="PackedScene" uid="uid://dl6tqdrat4gwg" path="res://Stool by Quaternius - TvaOenUAni.glb" id="22_4k2k6"]
 [ext_resource type="PackedScene" uid="uid://csut56b0prs01" path="res://Simple bar by Russell Morgan - b4_X-wRqmyP.glb" id="22_a6jrf"]
 [ext_resource type="PackedScene" uid="uid://cpth841xbl64e" path="res://assets/Side table by Darwin Yamamoto - dfL6q_VTWVf.glb" id="22_d13ii"]
 [ext_resource type="PackedScene" uid="uid://bhnv0n4gxsoqk" path="res://assets/Bottle by Quaternius - FAHsHFXfTf.glb" id="25_jq2sk"]
@@ -32,6 +32,9 @@
 [ext_resource type="Script" uid="uid://58hk3sc5c40x" path="res://arrow_2.gd" id="30_seu75"]
 [ext_resource type="Script" uid="uid://8bdcg5lkavkn" path="res://arrow_3.gd" id="31_seu75"]
 [ext_resource type="Script" uid="uid://di7tiekmke3wv" path="res://arrow_4.gd" id="32_htxhm"]
+[ext_resource type="AudioStream" uid="uid://442sjn0ci8lh" path="res://assets/siren.mp3" id="33_jq2sk"]
+[ext_resource type="AudioStream" uid="uid://dsk1hut86wkha" path="res://assets/car crash.mp3" id="34_4k2k6"]
+[ext_resource type="Script" uid="uid://dbnt0wq4v8eer" path="res://changing_room.gd" id="35_0rl1p"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_v4lyh"]
 height = 3.16
@@ -215,6 +218,12 @@ uv1_scale = Vector3(0.725, 0.725, 0.725)
 [sub_resource type="BoxShape3D" id="BoxShape3D_u853y"]
 size = Vector3(14, 16, 8)
 
+[sub_resource type="Environment" id="Environment_v4lyh"]
+ambient_light_energy = 0.2
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6sdgv"]
+size = Vector3(56, 80, 77)
+
 [node name="Main" type="Node3D" unique_id=1868289842]
 
 [node name="Player" type="CharacterBody3D" parent="." unique_id=49671752]
@@ -237,7 +246,7 @@ shape = SubResource("CapsuleShape3D_v4lyh")
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=90459896]
 transform = Transform3D(0.061902598, 1.0834157, 0.53123355, 0, -0.9133632, 1.2602804, 0.061902598, -1.0834157, -0.53123355, 8.694229, 16.120346, 15.90151)
 light_color = Color(0.91045773, 0.82413054, 0.60225976, 1)
-light_energy = 1.225
+light_energy = 0.2
 light_indirect_energy = 6.408
 light_volumetric_fog_energy = 1.11
 light_angular_distance = 56.35
@@ -259,26 +268,22 @@ surface_material_override/0 = SubResource("StandardMaterial3D_5vvyt")
 
 [node name="C" type="MeshInstance3D" parent="House/Floor" unique_id=3965179]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.37, 25, -0.38)
-visible = false
 gi_lightmap_texel_scale = 0.5779
 mesh = SubResource("BoxMesh_3onca")
 surface_material_override/0 = SubResource("StandardMaterial3D_5vvyt")
 
 [node name="C2" type="MeshInstance3D" parent="House/Floor" unique_id=1430527354]
 transform = Transform3D(0.96, 0, 0, 0, 0.96, 0, 0, 0, 0.96, -2.4950001, 25, -69.91247)
-visible = false
 mesh = SubResource("BoxMesh_3prx4")
 surface_material_override/0 = SubResource("StandardMaterial3D_c6i3y")
 
 [node name="C4" type="MeshInstance3D" parent="House/Floor" unique_id=1912634292]
 transform = Transform3D(0.96, 0, 0, 0, 0.96, 0, 0, 0, 0.96, -2.015, -1, -69.91247)
-visible = false
 mesh = SubResource("BoxMesh_3prx4")
 surface_material_override/0 = SubResource("StandardMaterial3D_c6i3y")
 
 [node name="C3" type="MeshInstance3D" parent="House/Floor" unique_id=109835630]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.994907, 44.602398, -91.31838)
-visible = false
 mesh = SubResource("BoxMesh_u853y")
 surface_material_override/0 = SubResource("StandardMaterial3D_c2ibq")
 
@@ -361,6 +366,56 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.937726, 7.8048954, -20.152
 mesh = SubResource("SphereMesh_3onca")
 surface_material_override/0 = SubResource("StandardMaterial3D_3prx4")
 
+[node name="OmniLight3D" type="OmniLight3D" parent="House" unique_id=873770253]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4, -18)
+light_color = Color(1, 0.83137256, 1, 1)
+light_energy = 7.935
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="House" unique_id=321106135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4, -39)
+light_color = Color(1, 0.83137256, 1, 1)
+light_energy = 7.935
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="House" unique_id=1327748646]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4, -60)
+light_color = Color(1, 0.83137256, 1, 1)
+light_energy = 7.935
+
+[node name="OmniLight3D4" type="OmniLight3D" parent="House" unique_id=1399010084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4, -85)
+light_color = Color(1, 0.83137256, 1, 1)
+light_energy = 7.935
+
+[node name="OmniLight3D5" type="OmniLight3D" parent="House" unique_id=2087613917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 1, -90)
+light_color = Color(0.3758407, 0.51014394, 0.26569173, 1)
+light_energy = 3.285
+shadow_enabled = true
+omni_range = 9.0
+
+[node name="OmniLight3D6" type="OmniLight3D" parent="House" unique_id=492207658]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 21, -34)
+light_color = Color(0.9285004, 0.7454428, 0.38983312, 1)
+light_energy = 2.38
+omni_range = 16.0
+
+[node name="OmniLight3D7" type="OmniLight3D" parent="House" unique_id=406566036]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 8, 0)
+light_color = Color(0.7344588, 0.6652704, 0.20150602, 1)
+light_energy = 1.1
+omni_range = 13.0
+
+[node name="OmniLight3D8" type="OmniLight3D" parent="House" unique_id=1315681959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 19, 15)
+light_color = Color(0.9703433, 0.93535316, 0.69052297, 1)
+light_energy = 1.1
+omni_range = 13.0
+
+[node name="OmniLight3D9" type="OmniLight3D" parent="House" unique_id=635409833]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 20)
+light_color = Color(0.60784316, 0.72156864, 1, 1)
+light_energy = 7.395
+
 [node name="Walls2" type="StaticBody3D" parent="." unique_id=1539277518]
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="Walls2" unique_id=343840261]
@@ -417,7 +472,8 @@ transform = Transform3D(-6.567997e-07, 0, -16.96464, 0, 16.536963, 0, 15.0258255
 
 [node name="OmniLight3D" type="OmniLight3D" parent="Window by Justin Randall - dwBpM-aSA_t" unique_id=1609502449]
 transform = Transform3D(0.06655208, 0, -6.661338e-16, 0, 0.060470596, 0, 0, 0, 0.058946133, -0.1331042, 0, 0)
-light_color = Color(1, 0.8235294, 0.13333334, 1)
+light_color = Color(0.72137666, 0.87202555, 0.9134413, 1)
+light_energy = 3.576
 
 [node name="Main room" type="Node3D" parent="." unique_id=1997947559]
 
@@ -431,7 +487,6 @@ transform = Transform3D(-2.0116568e-07, 0, 4.3680005, 0, 4.9152, 0, -4.624, 0, -
 transform = Transform3D(-0.014426374, 0, -1.4988473e-09, 0, 0.014002636, 0, 1.1496013e-09, 0, -0.014890672, -2.000002, 22, -26)
 
 [node name="kiddo" type="Node3D" parent="." unique_id=926428993]
-visible = false
 
 [node name="MeshInstance3D8" type="MeshInstance3D" parent="kiddo" unique_id=1675035847]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.38125, 26.460115, -57.0317)
@@ -468,6 +523,14 @@ texture = ExtResource("15_vivmo")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66.851105, 22.474052, -95.91693)
 mesh = SubResource("BoxMesh_rg6rc")
 surface_material_override/0 = SubResource("StandardMaterial3D_03owx")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="kiddo" unique_id=972197494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 12, -64)
+light_color = Color(1, 0.8666667, 0.6666667, 1)
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="kiddo" unique_id=1162354510]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 43, -122)
+light_color = Color(1, 0.8666667, 0.6666667, 1)
 
 [node name="school" type="Node3D" parent="." unique_id=1951824892]
 visible = false
@@ -508,6 +571,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.851105, 16.421429, -88.319
 mesh = SubResource("BoxMesh_rg6rc")
 surface_material_override/0 = SubResource("StandardMaterial3D_03owx")
 
+[node name="OmniLight3D" type="OmniLight3D" parent="school" unique_id=1744851696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 10, -91)
+light_energy = 4.725
+omni_range = 11.0
+
 [node name="office" type="Node3D" parent="." unique_id=1327731240]
 visible = false
 
@@ -533,13 +601,31 @@ mesh = SubResource("BoxMesh_rg6rc")
 surface_material_override/0 = SubResource("StandardMaterial3D_03owx")
 
 [node name="Desk by Niko Hokkanen - c406LNgto0n" parent="office" unique_id=684612131 instance=ExtResource("18_074og")]
-transform = Transform3D(-4.9201543e-07, 0, 10.130401, 0, 9.11736, 0, -11.256001, 0, -4.4281387e-07, 54, 9, -93)
-
-[node name="Window1 white open 1731 by Virna Medina - 3P_Y8kq4Yz0" parent="office" unique_id=827965455 instance=ExtResource("20_82xsv")]
-transform = Transform3D(0, 0, 3.6000006, 0, 3.6000001, 0, -3.6000006, 0, 0, 62, 15, -72)
+transform = Transform3D(-4.9201543e-07, 0, 10.130401, 0, 9.11736, 0, -11.256001, 0, -4.4281387e-07, 54, 7, -93)
 
 [node name="Bookshelf by Wanja Pflüger - 15B0ihXkg3C" parent="office" unique_id=1393060629 instance=ExtResource("21_getpj")]
 transform = Transform3D(-3.9378028, -1.967626e-08, -1.7716814, 5.0623147e-08, 5.1018314, -1.7000373e-07, 1.0551308, 3.8011618e-07, -6.612007, 28, 12, -121)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="office" unique_id=1239238801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 51, 10, -93)
+light_color = Color(0.34980443, 0.66482687, 0.8464077, 1)
+light_energy = 16.0
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="office" unique_id=1113254775]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 10, -93)
+light_color = Color(0.34980443, 0.66482687, 0.8464077, 1)
+light_energy = 16.0
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="office" unique_id=1388224973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 10, -93)
+light_color = Color(0.34980443, 0.66482687, 0.8464077, 1)
+light_energy = 16.0
+
+[node name="OmniLight3D4" type="OmniLight3D" parent="office" unique_id=591270088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 57, 12, -93)
+light_color = Color(0.34980443, 0.66482687, 0.8464077, 1)
+light_energy = 16.0
+omni_range = 12.0
 
 [node name="living room" type="Node3D" parent="." unique_id=1828512859]
 visible = false
@@ -560,9 +646,33 @@ mesh = SubResource("BoxMesh_rg6rc")
 surface_material_override/0 = SubResource("StandardMaterial3D_03owx")
 
 [node name="Simple bar by Russell Morgan - b4_X-wRqmyP" parent="living room" unique_id=385859595 instance=ExtResource("22_a6jrf")]
-transform = Transform3D(-2.2911759e-07, 0, 6.000001, 0, 9.4752, 0, -5.2415996, 0, -2.6226834e-07, 61, 12, -96)
+transform = Transform3D(-2.2911759e-07, 0, 6.000001, 0, 6.63264, 0, -5.2415996, 0, -2.6226834e-07, 61, 9, -96)
+
+[node name="Root Scene" parent="living room" unique_id=1140377799 instance=ExtResource("22_4k2k6")]
+transform = Transform3D(5.46, 0, 0, 0, 3.1000001, 0, 0, 0, 6.879599, 33, 2, -105)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="living room" unique_id=653607396]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39, 7, -105)
+omni_range = 9.0
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="living room" unique_id=1333566796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33, 7, -105)
+omni_range = 4.0
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="living room" unique_id=270132733]
+transform = Transform3D(1, 0, 0, 0, 1.1, 0, 0, 0, 1, 33, 7, -105)
+omni_range = 11.0
+
+[node name="OmniLight3D5" type="OmniLight3D" parent="living room" unique_id=1999759976]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 7, -105)
+omni_range = 4.0
+
+[node name="OmniLight3D6" type="OmniLight3D" parent="living room" unique_id=1649296068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 7, -105)
+omni_range = 4.0
 
 [node name="end" type="Node3D" parent="." unique_id=926704846]
+visible = false
 
 [node name="MeshInstance3D8" type="MeshInstance3D" parent="end" unique_id=1816845420]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.38125, 20.460115, -57.0317)
@@ -594,15 +704,124 @@ transform = Transform3D(12.421499, 0, 0, 0, 8.354587, 0, 0, 0, 12.6207905, 42, 5
 [node name="wine bottle" parent="end" unique_id=26319572 instance=ExtResource("25_jq2sk")]
 transform = Transform3D(2.64, 0, 0, 0, 2.86, 0, 0, 0, 2.86, 42, 9, -72)
 
+[node name="OmniLight3D" type="OmniLight3D" parent="end" unique_id=291073633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47, 6, -115)
+
+[node name="OmniLight3D6" type="OmniLight3D" parent="end" unique_id=1500837515]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47, 6, -115)
+
+[node name="OmniLight3D7" type="OmniLight3D" parent="end" unique_id=277599608]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47, 6, -115)
+
+[node name="OmniLight3D19" type="OmniLight3D" parent="end" unique_id=421247234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47, 6, -115)
+
+[node name="OmniLight3D20" type="OmniLight3D" parent="end" unique_id=1323734322]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47, 6, -115)
+
+[node name="OmniLight3D21" type="OmniLight3D" parent="end" unique_id=208343141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47, 6, -115)
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="end" unique_id=1667512066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 2, -109)
+light_color = Color(0.8609906, 0.65017635, 0.2955672, 1)
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="end" unique_id=1648745588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 2, -109)
+light_color = Color(0.8609906, 0.65017635, 0.2955672, 1)
+
+[node name="OmniLight3D4" type="OmniLight3D" parent="end" unique_id=702301426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 2, -109)
+light_color = Color(0.8609906, 0.65017635, 0.2955672, 1)
+
+[node name="OmniLight3D5" type="OmniLight3D" parent="end" unique_id=668594387]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 2, -107)
+light_color = Color(0.8609906, 0.65017635, 0.2955672, 1)
+
+[node name="OmniLight3D16" type="OmniLight3D" parent="end" unique_id=1928920992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 2, -107)
+light_color = Color(0.8609906, 0.65017635, 0.2955672, 1)
+
+[node name="OmniLight3D17" type="OmniLight3D" parent="end" unique_id=1044951995]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 2, -107)
+light_color = Color(0.8609906, 0.65017635, 0.2955672, 1)
+
+[node name="OmniLight3D18" type="OmniLight3D" parent="end" unique_id=1419319462]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 2, -107)
+light_color = Color(0.8609906, 0.65017635, 0.2955672, 1)
+
+[node name="OmniLight3D8" type="OmniLight3D" parent="end" unique_id=1489123060]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52, 8, -91)
+light_color = Color(0.21564159, 0.76240873, 0.872005, 1)
+light_energy = 13.315
+light_indirect_energy = 10.485
+
+[node name="OmniLight3D9" type="OmniLight3D" parent="end" unique_id=1536351176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52, 8, -91)
+light_color = Color(0.21564159, 0.76240873, 0.872005, 1)
+light_energy = 13.315
+light_indirect_energy = 10.485
+
+[node name="OmniLight3D10" type="OmniLight3D" parent="end" unique_id=1199218028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52, 8, -91)
+light_color = Color(0.21564159, 0.76240873, 0.872005, 1)
+light_energy = 13.315
+light_indirect_energy = 10.485
+
+[node name="OmniLight3D11" type="OmniLight3D" parent="end" unique_id=1314203519]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 58, 14, -90)
+light_color = Color(0.21564159, 0.76240873, 0.872005, 1)
+light_energy = 13.315
+light_indirect_energy = 10.485
+
+[node name="OmniLight3D12" type="OmniLight3D" parent="end" unique_id=1124212704]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41, 13, -72)
+light_color = Color(1, 0.7529412, 1, 1)
+light_energy = 3.415
+
+[node name="OmniLight3D13" type="OmniLight3D" parent="end" unique_id=1963335207]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41, 13, -72)
+light_color = Color(1, 0.7529412, 1, 1)
+light_energy = 3.415
+
+[node name="OmniLight3D14" type="OmniLight3D" parent="end" unique_id=998157934]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41, 13, -72)
+light_color = Color(1, 0.7529412, 1, 1)
+light_energy = 3.415
+
+[node name="OmniLight3D15" type="OmniLight3D" parent="end" unique_id=628491558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 13, -72)
+light_color = Color(1, 0.7529412, 1, 1)
+light_energy = 3.415
+omni_range = 7.0
+
 [node name="GameManager" type="Node" parent="." unique_id=812610139]
 script = ExtResource("28_xuqvo")
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=423850016]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 2, -122)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 2, -120)
 stream = ExtResource("29_qsp4k")
+volume_db = -10.161
 unit_size = 15.87
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1178059656]
+
+[node name="FlashRect" type="ColorRect" parent="CanvasLayer" unique_id=1141508883]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BlackRect" type="ColorRect" parent="CanvasLayer" unique_id=1838365343]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
 
 [node name="Label" type="Label" parent="CanvasLayer" unique_id=1806158938]
 anchors_preset = 7
@@ -612,20 +831,13 @@ anchor_right = 0.5
 anchor_bottom = 1.0
 offset_left = -360.0
 offset_top = -97.0
-offset_right = 393.0
-offset_bottom = 3.0
+offset_right = 336.0
+offset_bottom = 5.0
 grow_horizontal = 2
 grow_vertical = 0
 theme_override_fonts/font = ExtResource("30_kq58d")
 theme_override_font_sizes/font_size = 25
-
-[node name="FlashRect" type="ColorRect" parent="CanvasLayer" unique_id=1141508883]
-visible = false
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+horizontal_alignment = 1
 
 [node name="Arrow1" type="Node3D" parent="." unique_id=283870479]
 script = ExtResource("28_kq58d")
@@ -682,8 +894,29 @@ texture = ExtResource("28_qsp4k")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 10.5, -18.5)
 shape = SubResource("BoxShape3D_u853y")
 
+[node name="SirenPlayer" type="AudioStreamPlayer3D" parent="." unique_id=386076323]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 0, -98)
+stream = ExtResource("33_jq2sk")
+
+[node name="CrashPlayer" type="AudioStreamPlayer3D" parent="." unique_id=1952752674]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 4, -119)
+stream = ExtResource("34_4k2k6")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=949703089]
+environment = SubResource("Environment_v4lyh")
+
+[node name="changing_room" type="Node3D" parent="." unique_id=872914187]
+script = ExtResource("35_0rl1p")
+
+[node name="Area3D" type="Area3D" parent="changing_room" unique_id=1226958363]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="changing_room/Area3D" unique_id=1979176547]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44.5, 39.5, -88)
+shape = SubResource("BoxShape3D_6sdgv")
+
 [connection signal="body_entered" from="Arrow1/Area3D" to="Arrow1" method="_on_area_3d_body_entered"]
 [connection signal="child_entered_tree" from="Arrow2" to="Arrow2" method="_on_child_entered_tree"]
 [connection signal="body_entered" from="Arrow2/Area3D" to="Arrow2" method="_on_area_3d_body_entered"]
 [connection signal="body_entered" from="Arrow3/Area3D" to="Arrow3" method="_on_area_3d_body_entered"]
 [connection signal="body_entered" from="Arrow4/Area3D" to="Arrow4" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="changing_room/Area3D" to="changing_room" method="_on_area_3d_body_entered"]
