@@ -11,10 +11,10 @@ Visit[ https://linalg137.github.io/starfield/](https://llg137.itch.io/tomorrow) 
 ## Instructions
 Move with WASD through the arrows on the hallway, reading through each step. Press E to continue. Walk _through_ the door into the room, where you'll find a child's bedroom. Stay there and let the room shift in front of your eyes (there should be a 20 second interlude between each one). 
 
-### Screenshots
+## Screenshots
 <img width="325" height="256" alt="image" src="https://github.com/user-attachments/assets/36cd7eda-12bd-450f-a47d-48a41da87e8f" />
 
-### Credits--
+## Credits--
 school desk by Jonathan Granskog [CC-BY] via Poly Pizza  
 Blackboard by jeremy [CC-BY] via Poly Pizza  
 Message board by Poly by Google [CC-BY] via Poly Pizza  
