@@ -14,5 +14,14 @@ Move with WASD through the arrows on the hallway, reading through each step. Pre
 ### Screenshots
 <img width="325" height="256" alt="image" src="https://github.com/user-attachments/assets/36cd7eda-12bd-450f-a47d-48a41da87e8f" />
 
+### Credits--
+school desk by Jonathan Granskog [CC-BY] via Poly Pizza
+Blackboard by jeremy [CC-BY] via Poly Pizza
+Message board by Poly by Google [CC-BY] via Poly Pizza
+Bookshelf by Wanja Pflüger [CC-BY] via Poly Pizza
+Desk by Niko Hokkanen [CC-BY] via Poly Pizza
+Simple bar by Russell Morgan [CC-BY] via Poly Pizza
+Toilet by jeremy [CC-BY] via Poly Pizza
+Shower head by Poly by Google [CC-BY] via Poly Pizza
 
 
